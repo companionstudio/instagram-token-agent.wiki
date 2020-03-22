@@ -1,0 +1,1 @@
+![Logo](https://raw.githubusercontent.com/companionstudio/instagram-token-agent/master/public/logo.svg)
