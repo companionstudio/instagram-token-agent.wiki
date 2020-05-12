@@ -1,4 +1,4 @@
-# Edit: ⚠️ Don't use this! This method will not work for Basic Display API applications.
+# ⚠️ Don't use this! This method will not work for Basic Display API applications.
 
 ## Working with API Limits
 
