@@ -1,3 +1,5 @@
+# Edit: ⚠️ Don't use this! This method will not work for Basic Display API applications.
+
 ## Working with API Limits
 
 The Instagram Basic Display API is rate limited according to the number of users assigned to your app. When you first create your app, you only have a single test user, so whatever is using your tokens (for example, instafeed.js on your website), can make 200 requests per hour. A busy website will easily exhaust this limit.
