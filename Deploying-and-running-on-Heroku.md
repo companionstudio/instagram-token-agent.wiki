@@ -7,7 +7,7 @@ Instagram Token Agent is designed to be configured using Heroku's web UI or CLI.
 | Key  | Description  | Default  |
 |---|---|---|
 | `HIDE_HELP_PAGES` | Set to `true` to turn off the setup pages that aren't needed in production.  | none (Help pages display by default) |
-| `ALLOWED_DOMAINS`  | White-list of the domains that can request the token via JS snippet or JSON object | [YOUR_APP_NAME.herokuapp.com  |
+| `ALLOWED_DOMAINS`  | White-list of the domains that can request the token via JS snippet or JSON object | [YOUR_APP_NAME].herokuapp.com  |
 | `REFRESH_MODE`  | How should the refresh schedule work? Currently, only 'cron' is allowed, which refreshes on a set schedule | `cron`  |
 | `REFRESH_FREQUENCY`  | How often should we refresh the token? Currently 'daily', 'weekly', 'monthly' are supported.  | `weekly`  |
 | `JS_CONSTANT_NAME` | Set the name of the constant provided by the JS snippet  | `InstagramToken` |
