@@ -1,4 +1,8 @@
-The Heroku button featured in the project Readme is great for deploying the latest version of the app, but it doesn't help you to update your app once it's deployed. There are two options for updating your app:
+The Heroku button featured in the project Readme is great for deploying the latest version of the app, but it doesn't help you to update your app once it's deployed. To do this, follow these instructions:
+
+First time users: both options below require you have the [Heroku Command Line tool installed](https://devcenter.heroku.com/articles/heroku-cli) and logged into your Heroku account.
+
+From there, there are two options:
 
 * [I'm comfortable with command-line Git](#using-git-from-the-command-line).
 * [I don't want to use the command line](#updating-without-the-command-line).
